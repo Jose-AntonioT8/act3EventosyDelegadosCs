@@ -1,0 +1,8 @@
+C:\Users\jdomgon334\Documents\act3EventosyDelegados\act3EventosyDelegados\bin\Debug\act3EventosyDelegados.exe.config
+C:\Users\jdomgon334\Documents\act3EventosyDelegados\act3EventosyDelegados\bin\Debug\act3EventosyDelegados.exe
+C:\Users\jdomgon334\Documents\act3EventosyDelegados\act3EventosyDelegados\bin\Debug\act3EventosyDelegados.pdb
+C:\Users\jdomgon334\Documents\act3EventosyDelegados\act3EventosyDelegados\obj\Debug\act3EventosyDelegados.csproj.AssemblyReference.cache
+C:\Users\jdomgon334\Documents\act3EventosyDelegados\act3EventosyDelegados\obj\Debug\act3EventosyDelegados.csproj.CoreCompileInputs.cache
+C:\Users\jdomgon334\Documents\act3EventosyDelegados\act3EventosyDelegados\obj\Debug\act3EventosyDelegados.exe
+C:\Users\jdomgon334\Documents\act3EventosyDelegados\act3EventosyDelegados\obj\Debug\act3EventosyDelegados.pdb
+C:\Users\jdomgon334\Documents\act3EventosyDelegados\act3EventosyDelegados\obj\Debug\act3EventosyDelegados.exe.config
